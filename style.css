@@ -1,0 +1,202 @@
+/* ========== BASIC RESET ========== */
+/* Pang-reset ng default styles ng browser para consistent sa lahat ng devices */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== BODY STYLING ========== */
+/* Main font and background ng buong page */
+body {
+    font-family: 'Georgia', serif; /* Elegant serif font */
+    background-color: #fff7f9; /* Pastel pink background for soft look */
+    color: #333; /* Dark gray text para readable */
+    line-height: 1.6; /* Mas maganda spacing ng lines */
+}
+
+/* ========== MAIN CONTAINER ========== */
+/* Central wrapper para hindi masyadong wide yung content */
+.container {
+    max-width: 1100px; /* Slightly wider para kasya yung dalawang columns */
+    margin: 20px auto; /* Centered sa page */
+    padding: 20px;
+}
+
+/* ========== HEADER ========== */
+/* Style para sa top part ng page na may pangalan, ribbon, profile pic */
+header {
+    text-align: center;
+    padding: 25px;
+    background-color: #fff; /* White background para clean look */
+    border-radius: 12px; /* Rounded corners para soft tignan */
+    border: 3px dashed #f3cfe2; /* Cute dashed pink border */
+    margin-bottom: 20px;
+}
+
+/* Ribbon container */
+.ribbon {
+    text-align: center; /* Centers the image horizontally */
+    margin-bottom: 10px;
+}
+
+/* Ribbon image styling */
+.ribbon img {
+    width: 50px; /* Adjustable size */
+    height: auto;
+    display: inline-block;
+}
+
+/* Profile picture styling */
+.profile-pic {
+    width: 200px;
+    height: 200px;
+    object-fit: cover; /* Para sakto lang yung crop */
+    border-radius: 50%; /* BILOG */
+    border: 3px solid #f3cfe2; /* Pink border */
+    margin-bottom: 15px;
+}
+
+/* Name text styling */
+header h1 {
+    font-size: 2.5em;
+    color: #d27ca6; /* Soft pink heading */
+}
+
+/* Tagline styling */
+header .tagline {
+    font-style: italic;
+    color: #a15c7d; /* Slightly darker pink */
+    font-size: 25px;
+}
+
+/* ========== SECTION GENERAL STYLING ========== */
+/* General box style para sa each section (Objective, Skills, etc.) */
+section {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #f3cfe2;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05); /* Soft shadow para lifted look */
+}
+
+/* Section headings */
+section h2 {
+    color: #d27ca6; /* Same pink as header */
+    border-bottom: 1px solid #f3cfe2; /* Divider line */
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+}
+
+/* List style */
+ul {
+    list-style-type: circle;
+    padding-left: 64px;
+}
+ul li {
+    margin: 5px 0;
+}
+
+/* ========== TWO-COLUMN LAYOUT ========== */
+/* Para hati sa dalawang columns yungng content */
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dalawang pantay na columns */
+    gap: 20px; /* Space sa pagitan */
+}
+
+/* Each column content arrangement */
+.column {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Full-width section (used sa Objective at Certifications) */
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* Social media links style para same sa headings */
+.social-link {
+    color: #d27ca6; /* Same pink as headings */
+    font-weight: bold;
+    text-decoration: none;
+}
+.social-link:hover {
+    text-decoration: underline; /* May underline kapag hover */
+}
+
+/* ========== PROGRESS BAR ========== */
+/* Wrapper ng progress bar */
+.progress-bar {
+    background-color: #fff7f9; /* Pastel pink background sa loob */
+    border: 1px solid #f3cfe2;
+    border-radius: 20px;
+    height: 18px;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+/* Filled part ng progress bar */
+.progress {
+    height: 100%;
+    background-color: #d27ca6; /* Pink fill */
+    border-radius: 20px;
+    transition: width 0.5s ease-in-out;
+}
+
+/* ========== EDUCATIONAL ATTAINMENT STYLING ========== */
+/* Space sa pagitan ng bawat entry */
+.edu-entry {
+    margin-bottom: 15px;
+}
+
+/* Course/program title alignment */
+.course {
+    margin-left: 10px;
+}
+
+/* School details alignment */
+.details {
+    margin-left: 130px; /* Adjust para pantay sa ibang labels */
+}
+
+/* Bold labels like ELEMENTARY, SECONDARY, etc. */
+.edu-entry strong {
+    font-weight: bold;
+}
+
+/* Italic course/program names */
+.edu-entry em {
+    font-style: italic;
+}
+
+/* Placeholder width para sa walang label BWAHAHAHAHAH (Senior High) */
+.label-empty {
+    display: inline-block;
+    width: 110px; /* Kapantay ng width ng "SECONDARY:" label */
+}
+
+/* ========== RESPONSIVE TWO-COLUMN FIX ========== */
+/* Para sa layout na responsive kahit maliit ang screen */
+.two-column {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.column {
+    flex: 1;
+    min-width: 300px; /* Para hindi masyadong masikip */
+    vertical-align: top;
+}
